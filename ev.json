@@ -1,0 +1,22 @@
+{
+	"id": "25e1a2fc-06a3-497d-ab75-5df1b80270c4",
+	"name": "Qa",
+	"values": [
+		{
+			"key": "timestamp",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		},
+		{
+			"key": "token",
+			"value": "",
+			"type": "any",
+			"enabled": true
+		}
+	],
+	"color": null,
+	"_postman_variable_scope": "environment",
+	"_postman_exported_at": "2026-04-01T06:56:24.880Z",
+	"_postman_exported_using": "Postman/12.4.3"
+}
